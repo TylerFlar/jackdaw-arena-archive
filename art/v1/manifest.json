@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "game": "1.0.1o",
+  "atlases": {
+    "cards": {
+      "file": "cards.png",
+      "cell": [
+        142,
+        190
+      ],
+      "size": [
+        1846,
+        760
+      ]
+    },
+    "centers": {
+      "file": "centers.png",
+      "cell": [
+        142,
+        190
+      ],
+      "size": [
+        994,
+        950
+      ]
+    },
+    "jokers": {
+      "file": "jokers.png",
+      "cell": [
+        142,
+        190
+      ],
+      "size": [
+        1420,
+        3040
+      ]
+    },
+    "tarots": {
+      "file": "tarots.png",
+      "cell": [
+        142,
+        190
+      ],
+      "size": [
+        1420,
+        1140
+      ]
+    },
+    "vouchers": {
+      "file": "vouchers.png",
+      "cell": [
+        142,
+        190
+      ],
+      "size": [
+        1278,
+        760
+      ]
+    },
+    "boosters": {
+      "file": "boosters.png",
+      "cell": [
+        142,
+        190
+      ],
+      "size": [
+        568,
+        1710
+      ]
+    },
+    "stickers": {
+      "file": "stickers.png",
+      "cell": [
+        142,
+        190
+      ],
+      "size": [
+        710,
+        570
+      ]
+    },
+    "tags": {
+      "file": "tags.png",
+      "cell": [
+        68,
+        68
+      ],
+      "size": [
+        408,
+        340
+      ]
+    },
+    "stakes": {
+      "file": "stakes.png",
+      "cell": [
+        58,
+        58
+      ],
+      "size": [
+        290,
+        116
+      ]
+    },
+    "blinds": {
+      "file": "blinds.png",
+      "cell": [
+        68,
+        68
+      ],
+      "size": [
+        68,
+        2108
+      ]
+    }
+  },
+  "font": "m6x11plus.ttf",
+  "credit": "Balatro art \u00a9 LocalThunk. m6x11 font by Daniel Linssen."
+}
